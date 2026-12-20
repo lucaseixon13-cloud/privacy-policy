@@ -1,2 +1,2 @@
 # privacy-policy
-TheNightShift Privacy Policy
+Airborne: Survival Privacy Policy
