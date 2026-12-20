@@ -4,7 +4,7 @@
 
 ## 1. Introduction
 
-This Privacy Policy explains how TheNightShift collects, uses and stores information when you play our game.
+This Privacy Policy explains how Airborne: Survival collects, uses and stores information when you play our game.
 
 ## 2. Information We Collect
 
